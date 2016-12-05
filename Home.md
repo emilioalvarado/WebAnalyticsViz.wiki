@@ -1,4 +1,4 @@
-! [Uniandeslogo] (http://www.uniandes.edu.co/templates/tmpl_uniandes/images/logo.png)
+![Uniandeslogo] (http://www.uniandes.edu.co/templates/tmpl_uniandes/images/logo.png)
 ### Systems Engineering and Computing
 ### Course: ISIS 4822-VISUAL ANALYTICS
 ### Final project
