@@ -127,7 +127,8 @@ Finally, in the lower right is the ** display # 4 **, which contains those pages
 
 ###5. Mockup proposed
 
-The mockup of the proposed visualization is published in the following path: https://drive.google.com/file/d/0B4YkS5NdSeRHUVhuTENSTTc4bmc/view
+The mockup of the proposed visualization is published in the following path: 
+https://drive.google.com/open?id=0B4YkS5NdSeRHOXA1LWRSZFY5bG8
 
 ### 6. References and Bibliography
 
