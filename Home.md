@@ -25,7 +25,7 @@ Content
 #### 4.1. Abstraction of data (WHAT)
 #### 4.2. Abstraction of tasks (WHY)
 #### 4.3. Modism (HOW)
-### 5. Mockup proposed
+### 5. Demo video
 ### 6. References and Bibliography
 ### 7. Event Log
 
@@ -90,45 +90,28 @@ It is a data table with ordered quantitative attributes such as the date and tim
 
 ### 4.2. Abstraction of tasks (WHY) ... in process ....
 
-** Task 1: ** ** Submit ** the ** distribution ** of user visits on the company's website over time.
+** Task 1: To present the distribution of the pages visited by the users in a given period of time.
 
-** Task 2: ** ** Identify ** the visitors' conversion rate to the company's web site (the% of those users who arrive at the acquisition of one of the products).
+** Task 2: To discover characteristics of interest – as the quantity of users with similar navigation behaviors per session or the different routes and sales funnels that were found.
 
-** Task3: ** ** Derive ** a set of data from the filter made, generating a dataset of type tree where the navigation path of the user becomes important.
+** Task3: To compare the behaviour of browsing routes of site visitors without a previously established goal.
 
-** Task4: ** ** Compare ** the behavior of the sales funnel (_feature_) of website visitors between two user-defined periods of time.
-
-** Task 5: ** ** Navigate ** through the website visitors data to ** discover ** correlation ** and impact (_feature) on visitor conversion rate Based on a change applied on the company's website.
-
-** Task6: ** ** Identify ** on which pages (_feature_) of the sales funnel users quit the search more frequently.
 
 ### 4.3. Modism (HOW)
 
 The suggested visualization is composed of several idioms, which are described below:
 
-In the first instance a general visualization of the traffic of the website that uses the concept of _overview_ is presented, it is used as a mark the point and as channels the horizontal position (which represents the time on the X axis, from left to right) the Vertical position (which represents the number of visits in a given day-time), the color (which identifies the web page analyzed). Additionally these points are grouped through the connection by means of lines, indicating that the connected points correspond to the number of visits of the same page in different moments in the time. In this display (** visualization # 1 **) the quantitative data (time and number of visits) are expressed (_express_) and are sorted temporarily on the horizontal axis; And categorical data are separated (_separate_) by differentiating them with lines (connected points) that use different color tones. In this way, Task ** ** is supported.
+Task1: Selecting each of the routes followed by the user in a sunsburst.
 
-This first idiom is chained with the other elements of the visualization, so that the result of the interaction produces changes in the other visualizations.
+Task2: Using a bar diagram where the x-axis represents the dates of visits to the web page and the y-axis represents the number of users who made the same route on a given day. A data aggregation by date is performed, according to the selected roit in figure 1.
 
-The next part consists of the visualization of two sales funnel (** visualization # 2 **), which represent the '_embudo_' that relates the behavior of the number of visits received through the website and how they are directed By means of different web pages towards the site of final purchase by the user, including the count of visits at each point of the process.
-
-Before describing the display of the funnel we must mention that it is accompanied by a table with the detail of the behavior of the same, which contains the page visited ( 'type of visit'), the number of visits and the percentage of each one over the total. This table supports ** Task 2 **.
-
-The _funnel _ visualization tries to represent the sales funnel, which is why the bars in the diagram are centered, to take advantage of a preattentive characteristic associated with the user's understanding of a funnel (in this visualization we are going to frame the Bars in a frame illustrating a funnel). Here the line is used as a mark and as a channel the vertical position (indicating the pages visited in the route of the purchase process), downwards from top to bottom; And length (indicating the% of visits per page). The color saturation channel is also used to represent the advance on the pages towards the point of purchase. In this visualization the quantitative data of percentage of visits are expressed, and they are ordered according to the pages that represent the process of navigation and purchase.
-
-As indicated above, the interaction in the first visualization generates modifications in the others. This is how the first one supports the filter by time ranges, so that the traffic data belonging to the filter conform (_derivan_) a new dataset where the sequence of visits to the pages that make up the purchase process, Reason the generated dataset has tree characteristics, given the hierarchy and order of pages leading to the final purchase point (tree leaves). These elements support the Task 3 **.
-
-From the selection of two time periods using the display filter # 1, it is possible to obtain two data sets to generate the second funnel display of the second part (display # 2). In this it is possible to compare the conversion rate of each period of time, as well as the behavior of each funnel in each of the pages of the sales process (diagram bars). These elements support ** Task 4 **.
-
-In the lower left part, the display # 3 **, which corresponds to the behavior of the visits in the web pages that participate in the sales process (only those belonging to the funnel) appears in the lower left. This graph is updated from the previously described filters, and allows the user to navigate on these specific data to discover insights associated with funnel behavior and page visits, in relation to adjustments made to the website in A period of time determined and that the customer knows (these changes are not reflected in the data). These elements support the Task 5 **. This visualization uses the idiom described in visualization # 1, except that it only contains the pages that are involved in the sales process.
-
-Finally, in the lower right is the ** display # 4 **, which contains those pages that represent the leaves of the tree, that is, the final page where the user browsing process ended. This visualization uses the barchart fad, where the mark is the line, and the channels the length (which indicates the number of hits) and the color tone (which indicates the categorical attribute of the page last visited in the purchase). The data are expressed and ordered from lowest to highest number of visits. The purpose is to identify the page or pages other than the purchase page where the user ends their search and browsing the site, without ending an effective purchase. These elements support the Task 6 **.
+Task 3: Using a data table that shows filtered information for the particular day selected in Graph 2, where the user information, session, date, time and pages visited are displayed.
 
 
-###5. Mockup proposed
+###5. Demo video
 
-The mockup of the proposed visualization is published in the following path: 
-https://drive.google.com/open?id=0B4YkS5NdSeRHOXA1LWRSZFY5bG8
+The demo of the proposed visualization is published in the following path: 
+https://drive.google.com/file/d/0B4YkS5NdSeRHQnJvWUxILWktT28/view
 
 ### 6. References and Bibliography
 
