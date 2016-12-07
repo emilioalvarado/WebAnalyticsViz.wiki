@@ -2,42 +2,42 @@
 ### Systems Engineering and Computing
 ### Course: ISIS 4822-VISUAL ANALYTICS
 ### Final project
-* Adriana López a.lopezs@uniandes.edu.co
+* Adriana Lopez a.lopezs@uniandes.edu.co
 * William Rojas w.rojas@uniandes.edu.co
 * Emilio Alvarado ea.alvarado67@uniandes.edu.co
 
 Content
 
 ### 1. Knowing the customer
-#### 1.1. Who?
-#### 1.2. What is his job
-#### 1.3. What instruments do you use?
-### 2. Identification of the need
-#### 2.1. What tasks do you like to solve?
+#### 1.1. Who is?
+#### 1.2. What is his job?
+#### 1.3. What instruments does he use?
+### 2. Identifying the need
+#### 2.1. What tasks does he like to solve?
 #### 2.2. What are the tasks that have the greatest impact on the organization?
-#### 2.3. What kind of tasks can you not do with the current tools?
+#### 2.3. What kind of tasks can not he do with the current tools?
 ### 3. Understanding the data
 #### 3.1. Nature of the data
-#### 3.2. origins
+#### 3.2. Origins
 #### 3.3. Structure
 #### 3.4. Confidentiality
 ### 4. Analysis What, Why and How
 #### 4.1. Abstraction of data (WHAT)
 #### 4.2. Abstraction of tasks (WHY)
-#### 4.3. Modism (HOW)
+#### 4.3. Idiom (HOW)
 ### 5. Demo video
 ### 6. References and Bibliography
 ### 7. Event Log
 
 ## 1. Knowing the customer
  
-### 1.1. Who?
+### 1.1. Who is?
 Voicebunny.com is a digital content generation company framed in the segment of audio recordings of professional speakers. Its goal is to connect customers who require high quality professional voices with the owners of such voices. Among its services are: the search and hiring of speakers, the request for hearing and selection of speakers, the postulation of short-term projects and the postulation of large-scale recording projects.
 
 This business is developed through the web site https://es.voicebunny.com/, from which the client obtains large amount of information from visits through web analytics tools, and represent the analysis opportunity for this project.
 
 We had the opportunity to interview Carlos Rodríguez (Chief Data Scientist) and Abelardo Duarte (Chief of Bunny Fulfillment). Abelardo is the implementer of the company's analytics solution, and one of the main stakeholders in gaining insights from the volume of data the company has at the moment. Carlos is the chief of data scientists, a key player in understanding the tasks, data, and processing challenges they represent.
-### 1.2. What is your job?
+### 1.2. What is him job?
 Our client is in charge of the analysis of the organization's website, in order to identify opportunities for improvement through the analysis of the navigation data of its users.
 ### 1.3. What tools do you use?
 The tools used are: Google Analytics and Snowplow. With Google Analytics they get site traffic information and standard information; With Snowplow can additionally store the browsing data for further analysis, taking into account historical data analysis.
@@ -88,7 +88,7 @@ In a first instance and in consensus with the customer, the identification data 
 * Session identifier: quantitative, sequential
 It is a data table with ordered quantitative attributes such as the date and time of the visit of each user, the user identifier, the session identifier and the type of event; And categorical categorical attributes such as the identification of web pages. The arrangement of the data is static, taking into account that it will be taken from a database at an established cut-off date.
 
-### 4.2. Abstraction of tasks (WHY) ... in process ....
+### 4.2. Abstraction of tasks (WHY)
 
 ** Task 1: To present the distribution of the pages visited by the users in a given period of time.
 
@@ -97,7 +97,7 @@ It is a data table with ordered quantitative attributes such as the date and tim
 ** Task3: To compare the behaviour of browsing routes of site visitors without a previously established goal.
 
 
-### 4.3. Modism (HOW)
+### 4.3. Idiom (HOW)
 
 The suggested visualization is composed of several idioms, which are described below:
 
@@ -110,13 +110,13 @@ Task 3: Using a data table that shows filtered information for the particular da
 
 ###5. Demo video
 
-The demo of the proposed visualization is published in the following path: 
+The demo of the proposed visualization is published in the following url: 
 https://drive.google.com/file/d/0B4YkS5NdSeRHQnJvWUxILWktT28/view
 
 ### 6. References and Bibliography
 
 https://www.voicebunny.com/
-* https://es.wikipedia.org/wiki/Embudo_de_ventas
+* https://en.wikipedia.org/wiki/Conversion_funnel
 * http://snowplowanalytics.com/
 * https://github.com/snowplow/snowplow
 * https://github.com/snowplow/snowplow/wiki/canonical-event-model
