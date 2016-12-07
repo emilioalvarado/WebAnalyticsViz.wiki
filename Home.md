@@ -61,7 +61,7 @@ Among the tasks socialized by the client, the following two were emphasized:
 I. To discover relevant features in the navigation data, which allows them to learn from the behavior of the clients in their interaction with the website, in order to obtain an added value on the current tools in their analysis tasks for the Addressing efforts in improving the sales funnel and user experience.
 II. Make comparisons of the navigation data and the sales funnel in two periods of time, allowing the identification of differences in relevant aspects (user conversion rate, patterns and navigation behaviors) of the interaction in each of these periods.
 
-### 2.3. What kind of tasks can you do with current tools?
+### 2.3. What kind of tasks can not he do with the current tools?
 With the tools that the client currently has, it has not been possible to make comparisons over time of the information it has, it has had limitations in order to be able to work with the historical information it stores, since each time it makes a new configuration in the tool (Google analytics), the information log starts at that instant, which prevents the use of historical data for the new configuration.
 
 ##3. Understanding the data
@@ -86,13 +86,13 @@ In a first instance and in consensus with the customer, the identification data 
 * Page visited: categorical
 * Date of the visit: quantitative, sequential
 * Session identifier: quantitative, sequential
-It is a data table with ordered quantitative attributes such as the date and time of the visit of each user, the user identifier, the session identifier and the type of event; And categorical categorical attributes such as the identification of web pages. The arrangement of the data is static, taking into account that it will be taken from a database at an established cut-off date.
+There is a data table with ordered quantitative attributes such as the date and time of the visits of each user, the user identifier, the session identifier and the type of event; and categorical attributes such as the identification of web pages. The arrangement of the data is static, taking into account that it will be taken from a database at an established cut-off date.
 
 ### 4.2. Abstraction of tasks (WHY)
 
 ** Task 1: To present the distribution of the pages visited by the users in a given period of time.
 
-** Task 2: To discover characteristics of interest – as the quantity of users with similar navigation behaviors per session or the different routes and sales funnels that were found.
+** Task 2: To discover characteristics of interest – as the quantity of users with similar navigation behaviors per session or the different routes and conversion funnels that were found.
 
 ** Task3: To compare the behaviour of browsing routes of site visitors without a previously established goal.
 
@@ -101,11 +101,11 @@ It is a data table with ordered quantitative attributes such as the date and tim
 
 The suggested visualization is composed of several idioms, which are described below:
 
-Task1: Selecting each of the routes followed by the user in a sunsburst.
+Sunburst: this visualization lets the client gain a general understanding of the distribution of the different browsing routes followed by the users. The interaction with the visualization lets to know the percentage of users in a specific step of the route or in the complete route. A legend is provided at the right of the sunburst in order to know the different steps found in the data. On the top of the sunburst you can see a breadcrumb representing all the steps followed by a specific group of users.
 
-Task2: Using a bar diagram where the x-axis represents the dates of visits to the web page and the y-axis represents the number of users who made the same route on a given day. A data aggregation by date is performed, according to the selected roit in figure 1.
+After the selection of a specific route on the sunburst, a barchart visualization is presented in order to know the distribution of this route over the time. The x-axis represents the time (in days) and the y-axis represents the number of users who followed the same route on a given day.
 
-Task 3: Using a data table that shows filtered information for the particular day selected in Graph 2, where the user information, session, date, time and pages visited are displayed.
+Finally, you can get the details of the data corresponding to a selected bar on the barchart. This data is presented in table format, which shows detailed information as the session id, the timestamp and the complete url of the pages visited.
 
 
 ###5. Demo video
